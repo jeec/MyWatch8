@@ -1,0 +1,698 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BE5CAE8E2B5031B60066E464 /* MyWatch8 Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = BE5CAE8D2B5031B60066E464 /* MyWatch8 Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BE5CAE932B5031B60066E464 /* MyWatch8App.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE5CAE922B5031B60066E464 /* MyWatch8App.swift */; };
+		BE5CAE952B5031B60066E464 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE5CAE942B5031B60066E464 /* ContentView.swift */; };
+		BE5CAE972B5031B70066E464 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BE5CAE962B5031B70066E464 /* Assets.xcassets */; };
+		BE5CAE9A2B5031B70066E464 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BE5CAE992B5031B70066E464 /* Preview Assets.xcassets */; };
+		BE5CAEA42B5031B70066E464 /* MyWatch8_Watch_AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE5CAEA32B5031B70066E464 /* MyWatch8_Watch_AppTests.swift */; };
+		BE5CAEAE2B5031B70066E464 /* MyWatch8_Watch_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE5CAEAD2B5031B70066E464 /* MyWatch8_Watch_AppUITests.swift */; };
+		BE5CAEB02B5031B70066E464 /* MyWatch8_Watch_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE5CAEAF2B5031B70066E464 /* MyWatch8_Watch_AppUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BE5CAE8F2B5031B60066E464 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BE5CAE812B5031B60066E464 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BE5CAE8C2B5031B60066E464;
+			remoteInfo = "MyWatch8 Watch App";
+		};
+		BE5CAEA02B5031B70066E464 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BE5CAE812B5031B60066E464 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BE5CAE8C2B5031B60066E464;
+			remoteInfo = "MyWatch8 Watch App";
+		};
+		BE5CAEAA2B5031B70066E464 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BE5CAE812B5031B60066E464 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BE5CAE8C2B5031B60066E464;
+			remoteInfo = "MyWatch8 Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BE5CAEB62B5031B70066E464 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				BE5CAE8E2B5031B60066E464 /* MyWatch8 Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		BE5CAE872B5031B60066E464 /* MyWatch8.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyWatch8.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE5CAE8D2B5031B60066E464 /* MyWatch8 Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MyWatch8 Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE5CAE922B5031B60066E464 /* MyWatch8App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyWatch8App.swift; sourceTree = "<group>"; };
+		BE5CAE942B5031B60066E464 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BE5CAE962B5031B70066E464 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BE5CAE992B5031B70066E464 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		BE5CAE9F2B5031B70066E464 /* MyWatch8 Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MyWatch8 Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE5CAEA32B5031B70066E464 /* MyWatch8_Watch_AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyWatch8_Watch_AppTests.swift; sourceTree = "<group>"; };
+		BE5CAEA92B5031B70066E464 /* MyWatch8 Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MyWatch8 Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE5CAEAD2B5031B70066E464 /* MyWatch8_Watch_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyWatch8_Watch_AppUITests.swift; sourceTree = "<group>"; };
+		BE5CAEAF2B5031B70066E464 /* MyWatch8_Watch_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyWatch8_Watch_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BE5CAE8A2B5031B60066E464 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE5CAE9C2B5031B70066E464 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE5CAEA62B5031B70066E464 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BE5CAE802B5031B60066E464 = {
+			isa = PBXGroup;
+			children = (
+				BE5CAE912B5031B60066E464 /* MyWatch8 Watch App */,
+				BE5CAEA22B5031B70066E464 /* MyWatch8 Watch AppTests */,
+				BE5CAEAC2B5031B70066E464 /* MyWatch8 Watch AppUITests */,
+				BE5CAE882B5031B60066E464 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BE5CAE882B5031B60066E464 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BE5CAE872B5031B60066E464 /* MyWatch8.app */,
+				BE5CAE8D2B5031B60066E464 /* MyWatch8 Watch App.app */,
+				BE5CAE9F2B5031B70066E464 /* MyWatch8 Watch AppTests.xctest */,
+				BE5CAEA92B5031B70066E464 /* MyWatch8 Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BE5CAE912B5031B60066E464 /* MyWatch8 Watch App */ = {
+			isa = PBXGroup;
+			children = (
+				BE5CAE922B5031B60066E464 /* MyWatch8App.swift */,
+				BE5CAE942B5031B60066E464 /* ContentView.swift */,
+				BE5CAE962B5031B70066E464 /* Assets.xcassets */,
+				BE5CAE982B5031B70066E464 /* Preview Content */,
+			);
+			path = "MyWatch8 Watch App";
+			sourceTree = "<group>";
+		};
+		BE5CAE982B5031B70066E464 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				BE5CAE992B5031B70066E464 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		BE5CAEA22B5031B70066E464 /* MyWatch8 Watch AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				BE5CAEA32B5031B70066E464 /* MyWatch8_Watch_AppTests.swift */,
+			);
+			path = "MyWatch8 Watch AppTests";
+			sourceTree = "<group>";
+		};
+		BE5CAEAC2B5031B70066E464 /* MyWatch8 Watch AppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				BE5CAEAD2B5031B70066E464 /* MyWatch8_Watch_AppUITests.swift */,
+				BE5CAEAF2B5031B70066E464 /* MyWatch8_Watch_AppUITestsLaunchTests.swift */,
+			);
+			path = "MyWatch8 Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BE5CAE862B5031B60066E464 /* MyWatch8 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE5CAEB72B5031B70066E464 /* Build configuration list for PBXNativeTarget "MyWatch8" */;
+			buildPhases = (
+				BE5CAE852B5031B60066E464 /* Resources */,
+				BE5CAEB62B5031B70066E464 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BE5CAE902B5031B60066E464 /* PBXTargetDependency */,
+			);
+			name = MyWatch8;
+			productName = MyWatch8;
+			productReference = BE5CAE872B5031B60066E464 /* MyWatch8.app */;
+			productType = "com.apple.product-type.application.watchapp2-container";
+		};
+		BE5CAE8C2B5031B60066E464 /* MyWatch8 Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE5CAEB32B5031B70066E464 /* Build configuration list for PBXNativeTarget "MyWatch8 Watch App" */;
+			buildPhases = (
+				BE5CAE892B5031B60066E464 /* Sources */,
+				BE5CAE8A2B5031B60066E464 /* Frameworks */,
+				BE5CAE8B2B5031B60066E464 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "MyWatch8 Watch App";
+			productName = "MyWatch8 Watch App";
+			productReference = BE5CAE8D2B5031B60066E464 /* MyWatch8 Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BE5CAE9E2B5031B70066E464 /* MyWatch8 Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE5CAEBA2B5031B70066E464 /* Build configuration list for PBXNativeTarget "MyWatch8 Watch AppTests" */;
+			buildPhases = (
+				BE5CAE9B2B5031B70066E464 /* Sources */,
+				BE5CAE9C2B5031B70066E464 /* Frameworks */,
+				BE5CAE9D2B5031B70066E464 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BE5CAEA12B5031B70066E464 /* PBXTargetDependency */,
+			);
+			name = "MyWatch8 Watch AppTests";
+			productName = "MyWatch8 Watch AppTests";
+			productReference = BE5CAE9F2B5031B70066E464 /* MyWatch8 Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BE5CAEA82B5031B70066E464 /* MyWatch8 Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE5CAEBD2B5031B70066E464 /* Build configuration list for PBXNativeTarget "MyWatch8 Watch AppUITests" */;
+			buildPhases = (
+				BE5CAEA52B5031B70066E464 /* Sources */,
+				BE5CAEA62B5031B70066E464 /* Frameworks */,
+				BE5CAEA72B5031B70066E464 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BE5CAEAB2B5031B70066E464 /* PBXTargetDependency */,
+			);
+			name = "MyWatch8 Watch AppUITests";
+			productName = "MyWatch8 Watch AppUITests";
+			productReference = BE5CAEA92B5031B70066E464 /* MyWatch8 Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BE5CAE812B5031B60066E464 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					BE5CAE862B5031B60066E464 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					BE5CAE8C2B5031B60066E464 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					BE5CAE9E2B5031B70066E464 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = BE5CAE8C2B5031B60066E464;
+					};
+					BE5CAEA82B5031B70066E464 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = BE5CAE8C2B5031B60066E464;
+					};
+				};
+			};
+			buildConfigurationList = BE5CAE842B5031B60066E464 /* Build configuration list for PBXProject "MyWatch8" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BE5CAE802B5031B60066E464;
+			productRefGroup = BE5CAE882B5031B60066E464 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BE5CAE862B5031B60066E464 /* MyWatch8 */,
+				BE5CAE8C2B5031B60066E464 /* MyWatch8 Watch App */,
+				BE5CAE9E2B5031B70066E464 /* MyWatch8 Watch AppTests */,
+				BE5CAEA82B5031B70066E464 /* MyWatch8 Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BE5CAE852B5031B60066E464 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE5CAE8B2B5031B60066E464 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE5CAE9A2B5031B70066E464 /* Preview Assets.xcassets in Resources */,
+				BE5CAE972B5031B70066E464 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE5CAE9D2B5031B70066E464 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE5CAEA72B5031B70066E464 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BE5CAE892B5031B60066E464 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE5CAE952B5031B60066E464 /* ContentView.swift in Sources */,
+				BE5CAE932B5031B60066E464 /* MyWatch8App.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE5CAE9B2B5031B70066E464 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE5CAEA42B5031B70066E464 /* MyWatch8_Watch_AppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE5CAEA52B5031B70066E464 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE5CAEAE2B5031B70066E464 /* MyWatch8_Watch_AppUITests.swift in Sources */,
+				BE5CAEB02B5031B70066E464 /* MyWatch8_Watch_AppUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BE5CAE902B5031B60066E464 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BE5CAE8C2B5031B60066E464 /* MyWatch8 Watch App */;
+			targetProxy = BE5CAE8F2B5031B60066E464 /* PBXContainerItemProxy */;
+		};
+		BE5CAEA12B5031B70066E464 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BE5CAE8C2B5031B60066E464 /* MyWatch8 Watch App */;
+			targetProxy = BE5CAEA02B5031B70066E464 /* PBXContainerItemProxy */;
+		};
+		BE5CAEAB2B5031B70066E464 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BE5CAE8C2B5031B60066E464 /* MyWatch8 Watch App */;
+			targetProxy = BE5CAEAA2B5031B70066E464 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BE5CAEB12B5031B70066E464 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BE5CAEB22B5031B70066E464 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		BE5CAEB42B5031B70066E464 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MyWatch8 Watch App/Preview Content\"";
+				DEVELOPMENT_TEAM = ZF9SHBAAMU;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MyWatch8;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ass1.watch.MyWatch8.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		BE5CAEB52B5031B70066E464 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MyWatch8 Watch App/Preview Content\"";
+				DEVELOPMENT_TEAM = ZF9SHBAAMU;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = MyWatch8;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ass1.watch.MyWatch8.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		BE5CAEB82B5031B70066E464 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZF9SHBAAMU;
+				INFOPLIST_KEY_CFBundleDisplayName = MyWatch8;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ass1.watch.MyWatch8;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BE5CAEB92B5031B70066E464 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZF9SHBAAMU;
+				INFOPLIST_KEY_CFBundleDisplayName = MyWatch8;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ass1.watch.MyWatch8;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BE5CAEBB2B5031B70066E464 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZF9SHBAAMU;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ass1.watch.MyWatch8-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyWatch8 Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MyWatch8 Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		BE5CAEBC2B5031B70066E464 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZF9SHBAAMU;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ass1.watch.MyWatch8-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyWatch8 Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MyWatch8 Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		BE5CAEBE2B5031B70066E464 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZF9SHBAAMU;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ass1.watch.MyWatch8-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "MyWatch8 Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		BE5CAEBF2B5031B70066E464 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = ZF9SHBAAMU;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ass1.watch.MyWatch8-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "MyWatch8 Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BE5CAE842B5031B60066E464 /* Build configuration list for PBXProject "MyWatch8" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE5CAEB12B5031B70066E464 /* Debug */,
+				BE5CAEB22B5031B70066E464 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BE5CAEB32B5031B70066E464 /* Build configuration list for PBXNativeTarget "MyWatch8 Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE5CAEB42B5031B70066E464 /* Debug */,
+				BE5CAEB52B5031B70066E464 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BE5CAEB72B5031B70066E464 /* Build configuration list for PBXNativeTarget "MyWatch8" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE5CAEB82B5031B70066E464 /* Debug */,
+				BE5CAEB92B5031B70066E464 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BE5CAEBA2B5031B70066E464 /* Build configuration list for PBXNativeTarget "MyWatch8 Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE5CAEBB2B5031B70066E464 /* Debug */,
+				BE5CAEBC2B5031B70066E464 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BE5CAEBD2B5031B70066E464 /* Build configuration list for PBXNativeTarget "MyWatch8 Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE5CAEBE2B5031B70066E464 /* Debug */,
+				BE5CAEBF2B5031B70066E464 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BE5CAE812B5031B60066E464 /* Project object */;
+}
