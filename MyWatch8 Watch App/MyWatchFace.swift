@@ -75,4 +75,5 @@ func playSound() {
     } catch {
         print("音频文件加载失败：\(error.localizedDescription)")
     }
+    // add more comment to test git functionality.
 }

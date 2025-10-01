@@ -9,7 +9,7 @@ import SwiftUI
 
 @main
 struct MyWatch8_Watch_AppApp: App {
-    var body: some Scene {
+    var body: some Scene {  // comment out
         WindowGroup {
             ContentView()
         }
