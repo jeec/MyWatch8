@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		BE479B6C2B9C44E500F0F717 /* MyWatchFace.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE479B6B2B9C44E500F0F717 /* MyWatchFace.swift */; };
+		BE479B702B9C4E9500F0F717 /* InterfaceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE479B6F2B9C4E9500F0F717 /* InterfaceController.swift */; };
+		BE479B7A2B9D81F700F0F717 /* gun_shot.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = BE479B792B9D81F700F0F717 /* gun_shot.mp3 */; };
 		BE5CAE8E2B5031B60066E464 /* MyWatch8 Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = BE5CAE8D2B5031B60066E464 /* MyWatch8 Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		BE5CAE932B5031B60066E464 /* MyWatch8App.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE5CAE922B5031B60066E464 /* MyWatch8App.swift */; };
 		BE5CAE952B5031B60066E464 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE5CAE942B5031B60066E464 /* ContentView.swift */; };
@@ -56,6 +59,10 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		BE479B6B2B9C44E500F0F717 /* MyWatchFace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyWatchFace.swift; sourceTree = "<group>"; };
+		BE479B6F2B9C4E9500F0F717 /* InterfaceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterfaceController.swift; sourceTree = "<group>"; };
+		BE479B782B9CBAB400F0F717 /* MyWatch8-Watch-App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "MyWatch8-Watch-App-Info.plist"; sourceTree = SOURCE_ROOT; };
+		BE479B792B9D81F700F0F717 /* gun_shot.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = gun_shot.mp3; path = ../../../../Downloads/gun_shot.mp3; sourceTree = "<group>"; };
 		BE5CAE872B5031B60066E464 /* MyWatch8.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyWatch8.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BE5CAE8D2B5031B60066E464 /* MyWatch8 Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MyWatch8 Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		BE5CAE922B5031B60066E464 /* MyWatch8App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyWatch8App.swift; sourceTree = "<group>"; };
@@ -94,6 +101,14 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		BE479B742B9C619B00F0F717 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BE479B792B9D81F700F0F717 /* gun_shot.mp3 */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
 		BE5CAE802B5031B60066E464 = {
 			isa = PBXGroup;
 			children = (
@@ -118,7 +133,11 @@
 		BE5CAE912B5031B60066E464 /* MyWatch8 Watch App */ = {
 			isa = PBXGroup;
 			children = (
+				BE479B782B9CBAB400F0F717 /* MyWatch8-Watch-App-Info.plist */,
+				BE479B742B9C619B00F0F717 /* Resources */,
 				BE5CAE922B5031B60066E464 /* MyWatch8App.swift */,
+				BE479B6F2B9C4E9500F0F717 /* InterfaceController.swift */,
+				BE479B6B2B9C44E500F0F717 /* MyWatchFace.swift */,
 				BE5CAE942B5031B60066E464 /* ContentView.swift */,
 				BE5CAE962B5031B70066E464 /* Assets.xcassets */,
 				BE5CAE982B5031B70066E464 /* Preview Content */,
@@ -232,7 +251,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1500;
-				LastUpgradeCheck = 1500;
+				LastUpgradeCheck = 1520;
 				TargetAttributes = {
 					BE5CAE862B5031B60066E464 = {
 						CreatedOnToolsVersion = 15.0;
@@ -285,6 +304,7 @@
 			files = (
 				BE5CAE9A2B5031B70066E464 /* Preview Assets.xcassets in Resources */,
 				BE5CAE972B5031B70066E464 /* Assets.xcassets in Resources */,
+				BE479B7A2B9D81F700F0F717 /* gun_shot.mp3 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -310,6 +330,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				BE5CAE952B5031B60066E464 /* ContentView.swift in Sources */,
+				BE479B702B9C4E9500F0F717 /* InterfaceController.swift in Sources */,
+				BE479B6C2B9C44E500F0F717 /* MyWatchFace.swift in Sources */,
 				BE5CAE932B5031B60066E464 /* MyWatch8App.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -386,6 +408,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -447,6 +470,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -477,7 +501,9 @@
 				DEVELOPMENT_TEAM = ZF9SHBAAMU;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "MyWatch8-Watch-App-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = MyWatch8;
+				INFOPLIST_KEY_NSMotionUsageDescription = "我需要加速计来实现此功能";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKWatchOnly = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -507,7 +533,9 @@
 				DEVELOPMENT_TEAM = ZF9SHBAAMU;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "MyWatch8-Watch-App-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = MyWatch8;
+				INFOPLIST_KEY_NSMotionUsageDescription = "我需要加速计来实现此功能";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				INFOPLIST_KEY_WKWatchOnly = YES;
 				LD_RUNPATH_SEARCH_PATHS = (

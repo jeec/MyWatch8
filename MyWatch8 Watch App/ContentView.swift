@@ -8,12 +8,27 @@
 import SwiftUI
 
 struct ContentView: View {
+    @State var rotateDegree: CGFloat = 0
+    
     var body: some View {
+//        MyView()
+        MyWatchFace()
+    }
+        
+    @ViewBuilder
+    func MyView() -> some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            Circle()
+                .stroke(LinearGradient(colors: [.red, .yellow], startPoint: .leading, endPoint: .bottom), lineWidth: 10)
+//                .scaledToFit()
+//                .scaledToFill()
+                .background(.green, in: RoundedRectangle(cornerRadius: /*@START_MENU_TOKEN@*/25.0/*@END_MENU_TOKEN@*/))
+                .rotationEffect(.degrees(rotateDegree))
+                .onAppear(perform: {
+                    withAnimation(.linear(duration: 1.6).repeatForever(autoreverses: true)) {
+                        rotateDegree = 360
+                    }
+                })
         }
         .padding()
     }
